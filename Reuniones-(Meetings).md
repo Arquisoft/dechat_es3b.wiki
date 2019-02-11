@@ -26,9 +26,9 @@ como por ejemplo MySQL.
 ## Lenguaje
 
 Partimos de la propuesta de los sifuientes lenguajes:
--Java
--C#
--AngularJS (JavaScript)
+- Java
+- C#
+- AngularJS (JavaScript)
 
 Finalmente descartamos Java y C# por no tener un soporte directo de SOLID y 
 tener que implementar nosotros de forma adicional un controlador que comunique
@@ -93,9 +93,9 @@ When we need a database we are going to use a relacional one, like MySQL
 ## Language
 
 After a short Brain storm we consider this languages:
--Java
--C#
--Angular JS (JavaScript)
+- Java
+- C#
+- Angular JS (JavaScript)
 
 We decide to use AngularJS even though we don't have experience on it. We are more 
 used to program in Java and C#. All the examples and introduction codes are in this Languages
@@ -110,16 +110,16 @@ All the documentation is divided in 12 points of which we distribute 1, 2, 4, 9,
 
 We are 4 components so we are going to divide it this way:
 
--Person 1: Point 1
--Person 2: Point 10
--Person 3: Points 11 y 9
--Person 4: Points 2 y 4.
+- Person 1: Point 1
+- Person 2: Point 10
+- Person 3: Points 11 y 9
+- Person 4: Points 2 y 4.
 
 After a raffle the final results are:
--David: Person 4.
--Alba: Person 3.
--Yago: Person 1.
--Mar: Person 2.
+- David: Person 4.
+- Alba: Person 3.
+- Yago: Person 1.
+- Mar: Person 2.
 
 ## Work to do:
 
