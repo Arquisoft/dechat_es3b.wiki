@@ -55,16 +55,16 @@ La descripción de los puntos es la siguiente:
 
 Como somos 4 componentes en el grupo lo dividiremos de la siguiente manera:
 
--Persona 1: Punto 1
--Persona 2: Punto 10
--Persona 3: Punto 11 y 9
--Persona 4: Punto 2 y 4.
+- Persona 1: Punto 1
+- Persona 2: Punto 10
+- Persona 3: Punto 11 y 9
+- Persona 4: Punto 2 y 4.
 
 Trás un sorteo los resultados son los siguientes:
--David: Persona 4.
--Alba: Persona 3.
--Yago: Persona 1.
--Mar: Persona 2.
+- David: Persona 4.
+- Alba: Persona 3.
+- Yago: Persona 1.
+- Mar: Persona 2.
 
 ## Trabajo por hacer:
 
