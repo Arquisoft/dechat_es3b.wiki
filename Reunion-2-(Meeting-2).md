@@ -36,7 +36,7 @@ Las personas encargadas de hacer los puntos son:
 
 ## Trabajo por hacer:
 
-Leer y aprender mas sobre SOLID y sobretodo sobre Angular ya que creemos que todavía no tenemos los conocimientos que un proyecto de estas características necesita.
+Leer y aprender mas sobre SOLID y sobretodo sobre Angular ya que creemos que todavía no tenemos los conocimientos que un proyecto de estas características necesita. Terminar la documentación
 
 
 ## English (Inglés):
@@ -76,4 +76,4 @@ This is the final distribution of the work.
 
 ## Work to do:
 
-For the next meeting, each of us have to read and learn more of solid and Angular because we still don't have all the knowledge that a project like this needs.
+For the next meeting, each of us have to read and learn more of solid and Angular because we still don't have all the knowledge that a project like this needs. Finish the documentation
