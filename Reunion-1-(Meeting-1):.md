@@ -1,5 +1,3 @@
-# Reunion 1 (Meeting 1) 
-
 ## Español (Spanish):
 
 ## Objetivos
