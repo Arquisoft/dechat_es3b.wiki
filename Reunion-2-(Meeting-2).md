@@ -16,8 +16,8 @@ Comentar y resolver dudas sobre la documentación.
 Durante la reunion se resolvieron dudas; en concreto Mar, tenía una duda con el punto numero 10 de la documentación ( Requisitos de calidad ), en concreto comentar con los demás componentes del grupo los requisitos de la aplicación ya que es algo que necesitamos decidir entre todos, Yago también tenia dudas sobre esta parte del proyecto ya que se menciona también en la introducción.
 
 También David mostró un prototipo funcional de una aplicación en Angular la cual usa SOLID, esta aplicación permitía logearse usando la cuenta de solid, ver perfiles etc. Puede ser una buena base sobre la que cimentar la aplicación.
-image:src/docs/images/prototipo.jpeg[Prototipo]
 
+![Aplicación base usando SOLID](https://github.com/Arquisoft/dechat_es3b/blob/master/src/docs/images/prototipo.jpeg)
 
 Finalmente en la reunion tratamos los puntos restantes de la documentación y se decidió que los puntos 6, 7, y 8 de la documentación no son posibles de redactar en este momento con la situación actual del proyecto.
 
@@ -59,6 +59,7 @@ Resolve some doubts about Documentation.
 In the Meeting we resolve some doubts and talked about the documentation. Specifically, Mar had a doubt about point number 10 of the Documentation ( Quality Requirements ), she wanted to comment with us the requirements of the application because is something that we have to decide between us. Yago also had problems with this part, because it has a little mention in the introduction.
 
 David showed us a prototype using solid and wrote in Angular. This application allowed clients to login with their SOLID account in the application and logout. It could be a nice base to start coding the app.
+![Base application using SOLID](https://github.com/Arquisoft/dechat_es3b/blob/master/src/docs/images/prototipo.jpeg)
 
 Finally in the meeting we talked about the remaining points of the documentation and decided that is impossible to do the points number 6, 7 and 8 in this moment with our knoweledge and the state of the application itself.
 
