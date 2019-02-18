@@ -32,10 +32,10 @@ Resolve some doubts about Documentation.
 
 ## Participants
 
--Alba Serena Suárez
--David Rico Díaz
--Yago García Rodríguez
--Mar Rodríguez Medina
+- Alba Serena Suárez
+- David Rico Díaz
+- Yago García Rodríguez
+- Mar Rodríguez Medina
 
 ## Transcription
 
@@ -48,4 +48,3 @@ Finally in the meeting we talked about the remaining points of the documentation
 ## Work to do:
 
 For the next meeting, each of us have to read and learn more of solid and Angular because we still don't have all the knowledge that a project like this needs.
-
