@@ -24,9 +24,9 @@ Finalmente en la reunion tratamos los puntos restantes de la documentación y se
 En esta reunion nos repartimos los puntos que podemos hacer restantes 
 La descripción de los puntos es la siguiente:
 
-3- Contexto y alcance (Context and scope)
-5- Vista de bloque de construcción (Building block view)
-12- Glosario (Glossary)
+- 3. Contexto y alcance (Context and scope)
+- 5. Vista de bloque de construcción (Building block view)
+- 12. Glosario (Glossary)
 
 Las personas encargadas de hacer los puntos son:
 - David: Punto 5.
