@@ -35,7 +35,7 @@ Resolve some doubts about Documentation.
 -Alba Serena Suárez
 -David Rico Díaz
 -Yago García Rodríguez
-- Mar Rodríguez Medina
+-Mar Rodríguez Medina
 
 ## Transcription
 
