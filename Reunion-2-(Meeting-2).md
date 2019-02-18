@@ -64,9 +64,9 @@ Finally in the meeting we talked about the remaining points of the documentation
 
 In this meeting we report the remaining points of the documentation that we know how to do.
 
-3- Context and scope
-5- Building block view
-12- Glossary
+- 3. Context and scope
+- 5. Building block view
+- 12. Glossary
 
 This is the final distribution of the work.
 - David: Point 5.
