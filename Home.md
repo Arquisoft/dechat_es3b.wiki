@@ -1,1 +1,7 @@
-Esta es la pagina principal de la Wiki del proyecto. A esta Wiki iremos subiendo documentaciones y reuniones que vayamos teniendo para hacer esto posible
+# SOLID Chat
+Esta es la pagina principal de la Wiki del proyecto donde añadiremos las actas sobre las reuniones que vayamos teniendo a lo largo de todo el proyecto.
+
+##  Reuniones
+* [Reunión 1 (11/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-1-(Meeting-1):)
+* [Reunión 2 (18/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-2-(Meeting-2))
+
