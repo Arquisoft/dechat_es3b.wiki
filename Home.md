@@ -4,6 +4,7 @@ This is the main page of the Project Wiki where we will add the minutes about th
 ##  Meetings
 * [Meeting 1 (11/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-1-(Meeting-1):)
 * [Meeting 2 (18/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-2-(Meeting-2))
+* [Meeting 3 (25/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-3-(Meeting-3))
 
 # SOLID Chat
 Esta es la página principal de la Wiki del proyecto donde añadiremos las actas sobre las reuniones que vayamos teniendo a lo largo de todo el proyecto.
@@ -11,4 +12,5 @@ Esta es la página principal de la Wiki del proyecto donde añadiremos las actas
 ##  Reuniones
 * [Reunión 1 (11/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-1-(Meeting-1):)
 * [Reunión 2 (18/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-2-(Meeting-2))
+* [Reunión 3 (25/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-3-(Meeting-3))
 
