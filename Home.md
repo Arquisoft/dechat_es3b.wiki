@@ -14,4 +14,4 @@ Esta es la página principal de la Wiki del proyecto donde añadiremos las actas
 * [Reunión 1 (11/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-1-(Meeting-1):)
 * [Reunión 2 (18/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-2-(Meeting-2))
 * [Reunión 3 (25/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-3-(Meeting-3))
-* [Meeting 4 (04/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-4-(Meeting-4))
+* [Reunión 4 (04/02/2019)](https://github.com/Arquisoft/dechat_es3b/wiki/Reunion-4-(Meeting-4))
