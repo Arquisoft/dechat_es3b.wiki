@@ -22,7 +22,7 @@ En la reunion de hoy tuvimos una revisión en la cual se presentó el chat funci
 - Finalizar documentación.
 
 
-##Particionamiento del trabajo
+## Particionamiento del trabajo
 
 En próximas reuniones determinaremos la distribución del trabajo comentado anteriormente.
 
