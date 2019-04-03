@@ -1,4 +1,4 @@
-# SOLID Chat
+# deChat
 This is the main page of the Project Wiki where we will add the minutes about the meetings that we have throughout the project.
 
 ##  Meetings
